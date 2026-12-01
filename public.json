@@ -1,4 +1,41 @@
 {
-  "schema": "gard.expert.empty.v1",
-  "message": "오너 승인 목록 미배포"
+  "payload": {
+    "schema": "gard.expert.catalog.v1",
+    "generatedAt": "2026-12-01T09:45:28.575Z",
+    "owner": {
+      "name": "GARD_X80_Y16",
+      "credential": "자기 건강 경험 관리",
+      "bio": "",
+      "email": "annlim60@hanmail.net",
+      "publicKey": {
+        "crv": "P-256",
+        "ext": true,
+        "key_ops": [
+          "verify"
+        ],
+        "kty": "EC",
+        "x": "S-7lU1yvMuDFnd_ymCFM4WPuhENZCkjBlV2AkV8N48g",
+        "y": "cPmBIjb20BipGTKeZsu0XD_KwreEIa-7mpn7iKjApLI"
+      }
+    },
+    "assets": [
+      {
+        "id": "8b3e090f-3a03-4ec8-97dd-dd23e1778ede",
+        "version": 1,
+        "title": "건강경험 기록과 진료 질문 준비",
+        "category": "건강경험 / 자기기록",
+        "summary": "건강경험을 기록하고 의료진과 상의할 질문을 정리하는 일반 학습 자료",
+        "rights": "개인 학습·자기기록용. 재배포·재판매 금지."
+      },
+      {
+        "id": "00a4f573-520f-46d1-bde4-3538485fff66",
+        "version": 1,
+        "title": "온라인 지식과 오프라인 경험 연결",
+        "category": "학습 / 참여",
+        "summary": "구독한 일반 지식과 일상 경험을 연결하는 방법",
+        "rights": "개인 학습·자기기록용. 재배포·재판매 금지."
+      }
+    ]
+  },
+  "signature": "DVq9IhX7bAtQUfo81E6hj3bHTR2ZmCBhbiFZpHxWzA6U9fSMFNe2riqQlVABt7VQhU4krBRNGyU5cpm81nBldg=="
 }
