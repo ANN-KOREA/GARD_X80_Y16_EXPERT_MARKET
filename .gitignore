@@ -1,0 +1,7 @@
+*.zip
+*backup*.json
+*request*.json
+*delivery*.json
+*journal*.json
+*private*
+.env*
